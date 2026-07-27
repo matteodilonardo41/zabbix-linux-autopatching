@@ -1,0 +1,8 @@
+# Telegram notification configuration example
+
+TELEGRAM_BOT_TOKEN="replace_with_bot_token"
+TELEGRAM_CHAT_ID="replace_with_chat_id"
+
+# Optional notification settings
+TELEGRAM_PARSE_MODE="HTML"
+TELEGRAM_DISABLE_NOTIFICATION="false"
