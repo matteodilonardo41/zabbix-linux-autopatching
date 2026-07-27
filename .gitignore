@@ -1,0 +1,34 @@
+# Real inventories and host variables
+inventory/hosts.ini
+inventory/group_vars/
+inventory/host_vars/
+
+# Credentials and environment files
+.env
+*.env
+*.vault
+vault.yml
+secrets.yml
+
+# Real notification configuration
+templates/telegram.conf
+telegram.conf
+
+# Generated logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# Ansible temporary files
+*.retry
+.ansible/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
